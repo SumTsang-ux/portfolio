@@ -17,10 +17,93 @@
     <link href='https://fonts.googleapis.com/css?family=Poppins:300,400,500,700%7CPlayfair+Display:400,700&subset=latin,latin-ext' rel='stylesheet'>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Root Direct summary: layout as in root_text.png, on the ha-uxui.html CSS base -->
+    <style>
+        .root-summary {
+            margin-bottom: 50px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .root-summary h5 {
+            margin: 0 0 28px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #e5e5e5;
+            color: #6b6b6b;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: none;
+        }
+        .root-summary h3 {
+            margin: 0 0 28px;
+            color: #2f3337;
+            font-size: 42px;
+            font-weight: 600;
+            line-height: 1.28;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+        .root-summary .root-meta {
+            margin-bottom: 42px;
+        }
+        .root-summary .root-meta strong {
+            display: block;
+            margin-bottom: 6px;
+            color: #6b6b6b;
+            font-size: 17px;
+            font-weight: 600;
+        }
+        .root-summary .root-meta p,
+        .root-summary .root-meta a {
+            color: #8a8a8a;
+            font-size: 17px;
+            font-weight: 300;
+            line-height: 1.65;
+        }
+        .root-summary .root-meta p {
+            margin: 0;
+        }
+        .root-summary .root-meta a {
+            display: block;
+        }
+        .root-summary .root-meta a:hover,
+        .root-summary .root-meta a:focus {
+            color: #333;
+            text-decoration: none;
+        }
+        .root-summary ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .root-summary li {
+            margin-bottom: 38px;
+            color: #111;
+            font-size: 17px;
+            font-weight: 300;
+            line-height: 1.65;
+        }
+        .root-summary li::before {
+            content: "\2022\00a0";
+        }
+        .root-summary li:last-child {
+            margin-bottom: 0;
+        }
+        @media (max-width: 991px) {
+            .root-summary .col-md-4 {
+                margin-bottom: 50px;
+            }
+            .root-summary .col-md-4:last-child {
+                margin-bottom: 0;
+            }
+            .root-summary h3 {
+                font-size: 36px;
+            }
+        }
+    </style>
 </head>
 
 <body>
-
     <div class="header-wrapper header-dark-default clearfix">
         <header id="header3">
             <div class="header-inner">
@@ -55,185 +138,157 @@
             </div>
         </header>
     </div>
-<!-- #header end -->
 
+    <div class="page-content pt-50">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
 
+                    <div class="row root-summary">
+                        <div class="col-md-4">
+                            <h5>Project</h5>
+                            <h3>Root Direct<br>
+                            AI-assisted product<br>
+                            prototype</h3>
 
-<div class="page-content pt-50">
-<div class="container">
-<div class="row">
+                            <div class="root-meta">
+                                <strong>Client</strong>
+                                <p>有種直送 Root Direct</p>
+                            </div>
 
+                            <div class="root-meta">
+                                <strong>Links</strong>
+                                <p>
+                                    <a href="https://rootdirect-hk.onrender.com/" target="_blank" rel="noopener noreferrer">Rootdirect-hk</a>
+                                    <a href="https://www.instagram.com/rootdirect.hk/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                                    <a href="https://www.youtube.com/@RootDirect-hk" target="_blank" rel="noopener noreferrer">Youtube</a>
+                                </p>
+                            </div>
+                        </div>
 
-<!-- Project introduction and details -->
-<section class="col-md-12">
-  <h3>Root Direct</h3>
-  <p>AI-assisted product prototype — developing a farm-to-consumer digital experience that connects customers with seasonal local produce.</p>
+                        <div class="col-md-4">
+                            <h5>Pain Point</h5>
+                            <ul>
+                                <li>Identify a business opportunity in the farm-to-consumer delivery market.</li>
+                                <li>Build a distinctive brand with a clear value proposition and market positioning.</li>
+                                <li>Simplify seasonal product discovery and ordering through an intuitive user experience.</li>
+                                <li>Integrate AI-assisted workflows across the design and development process.</li>
+                            </ul>
+                        </div>
 
-  <div class="row" style="margin-bottom: 50px;">
-    <div class="col-md-4 col-sm-4">
-      <h5>Client</h5>
-      <p>有種直送 Root Direct</p>
+                        <div class="col-md-4">
+                            <h5>My Role</h5>
+                            <ul>
+                                <li>Developed the brand’s digital experience, combining product presentation, farm storytelling and ordering information.</li>
+                                <li>Designed and deployed the website, including an admin interface for managing product and farm imagery.</li>
+                                <li>Applied AI-assisted design and coding workflows to accelerate prototyping and implementation.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <ul class="vertical-stack-gallery">
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <div style="padding: 60px 0;">
+                                <h1 style="text-align: center; color: #ddd;">01</h1>
+                                <h6 style="text-align: center; color: #333;">. AI ASSIST .</h6>
+                            </div>
+                        </li>
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <img src="img/portfolio/header.jpg" alt="Homepage header">
+                            <img class="border" src="img/portfolio/root-01.jpg" alt="Root Direct homepage">
+                        </li>
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <div class="embed-responsive embed-responsive-16by9">
+                                <iframe src="https://www.youtube.com/embed/orOJpsuW3JI" title="Root Direct project video" allowfullscreen></iframe>
+                            </div>
+                        </li>
+
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <div style="padding: 60px 0;">
+                                <h1 style="text-align: center; color: #ddd;">02</h1>
+                                <h6 style="text-align: center; color: #333;">. HOMEPAGE .</h6>
+                            </div>
+                        </li>
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <img src="img/portfolio/header.jpg" alt="Homepage header">
+                            <img class="border" src="img/portfolio/root-02.jpg" alt="Root Direct homepage">
+                        </li>
+
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <div style="padding: 60px 0;">
+                                <h1 style="text-align: center; color: #ddd;">03</h1>
+                                <h6 style="text-align: center; color: #333;">. ABOUT .</h6>
+                            </div>
+                        </li>
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <img src="img/portfolio/header.jpg" alt="Homepage header">
+                            <img class="border" src="img/portfolio/root-03.jpg" alt="Root Direct about page">
+                        </li>
+
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <div style="padding: 60px 0;">
+                                <h1 style="text-align: center; color: #ddd;">04</h1>
+                                <h6 style="text-align: center; color: #333;">. PRICE LISTING .</h6>
+                            </div>
+                        </li>
+                        <li class="triggerAnimation animated" data-animate="fadeIn">
+                            <img src="img/portfolio/header.jpg" alt="Homepage header">
+                            <img class="border" src="img/portfolio/root-04.jpg" alt="Root Direct price listing">
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
     </div>
-    <div class="col-md-4 col-sm-4">
-      <h5>Type of Work</h5>
-      <p>
-        A. Digital Product Design<br>
-        - Brand and Website Experience<br>
-        - User Interface (UI) Design<br>
-        - Product Presentation and Ordering Flow<br>
-        <br>
-        B. AI-assisted Prototyping<br>
-        - AI-assisted Design and Coding<br>
-        - Website Development<br>
-        - Admin Interface Design
-      </p>
+
+    <div class="page-content portfolio-blog-nav-simple">
+        <div class="container-fluid">
+            <div class="row text-center">
+                <div class="col-md-4 col-sm-4 mb-0">
+                    <a href="index.html" class="nav-prev"><img src="img/svg/prev-arrow-dark.svg" alt="Prev"> <span>All Projects</span></a>
+                </div>
+                <div class="col-md-4 col-sm-4 mb-0">
+                    <a href="index.html" style="font-weight: 700; letter-spacing: 1px;">BACK TO ALL PROJECTS</a>
+                </div>
+                <div class="col-md-4 col-sm-4 mb-0"></div>
+            </div>
+        </div>
     </div>
-    <div class="col-md-4 col-sm-4">
-      <h5>Date</h5>
-      <p>2026</p>
+
+    <div id="footer-wrapper" class="footer-dark simple-style footer-box centered">
+        <footer id="footer">
+            <div class="container">
+                <div class="row mb-0">
+                    <div class="col-md-12">
+                        <a href="" class="to-top">
+                            <span class="icon-container"><img src="img/svg/to-top.svg" class="svg-theme-color" alt="To Top"></span>
+                        </a>
+                        <div class="logo">
+                            <a href="index.html">
+                                <span class="icon-container"><img class="svg-white" src="img/svg/logo-w.svg" alt="Logo"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <ul class="footer-widget-container col-md-12 mb-0">
+                        <li class="widget widget_nav_menu widget_horizontal_menu">
+                            <ul class="menu">
+                                <li class="menu-item"><a href="contact.html">Contact</a></li>
+                                <li class="menu-item"><a href="index.html">Work</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
     </div>
-  </div>
 
-  <div class="row" style="margin-bottom: 35px;">
-    <div class="col-md-12">
-      <h5>Project Links</h5>
-      <p>
-        <a href="https://rootdirect-hk.onrender.com/" target="_blank" rel="noopener noreferrer">Root Direct Website</a>
-        &nbsp; | &nbsp;
-        <a href="https://www.instagram.com/rootdirect.hk/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        &nbsp; | &nbsp;
-        <a href="https://www.youtube.com/@RootDirect-hk" target="_blank" rel="noopener noreferrer">YouTube</a>
-      </p>
-    </div>
-  </div>
-
-  <div class="row" style="margin-bottom: 35px;">
-    <div class="col-md-6 col-sm-6">
-      <h4>Pain Point</h4>
-      <ul>
-        <li>Identify a business opportunity in the farm-to-consumer delivery market.</li>
-        <li>Build a distinctive brand with a clear value proposition and market positioning.</li>
-        <li>Simplify seasonal product discovery and ordering through an intuitive user experience.</li>
-        <li>Integrate AI-assisted workflows across the design and development process.</li>
-      </ul>
-    </div>
-    <div class="col-md-6 col-sm-6">
-      <h4>My Role</h4>
-      <ul>
-        <li>Developed the brand’s digital experience, combining product presentation, farm storytelling and ordering information.</li>
-        <li>Designed and deployed the website, including an admin interface for managing product and farm imagery.</li>
-        <li>Applied AI-assisted design and coding workflows to accelerate prototyping and implementation.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<div class="col-md-12 project-gallery-wide"><ul class="vertical-stack-gallery">
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<!-- img src="img/portfolio/root-hero.jpg"/>
-
-<!-- heading -->
-<li class="triggerAnimation animated" data-animate="fadeIn">
-  <br><br><br>
-  <h1 style="text-align: center; color: #ddd;">01</h1>
-  <h6 style="text-align: center; color: #333;">. AI ASSIST .</h6>
-</li>
-
-<li class="triggerAnimation animated" data-animate="fadeIn">
-  <img src="img/portfolio/header.jpg" alt="Homepage header">
-  <img class="border" src="img/portfolio/root-01.jpg" alt="Root Direct homepage">
-</li>
-
-<div class="embed-responsive embed-responsive-16by9">
-  <iframe
-    src="https://www.youtube.com/embed/orOJpsuW3JI"
-    title="Root Direct project video"
-    allowfullscreen>
-  </iframe>
-</div>
-<br><br>
-    
-<!-- heading -->
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<br/><br/><br/>
-<h1 style="text-align: center; color: #ddd;"> 02</h1>
-<h6 style="text-align: center; color: #333;">. HOMEPAGE .</h6>
-</li>
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<img src="img/portfolio/header.jpg"/>
-<img class="border" src="img/portfolio/root-02.jpg"/>
-</li>
-<!-- heading -->
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<br/><br/><br/>
-<h1 style="text-align: center; color: #ddd;"> 03</h1>
-<h6 style="text-align: center; color: #333;">. ABOUT .</h6>
-</li>
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<img src="img/portfolio/header.jpg"/>
-<img class="border" src="img/portfolio/root-03.jpg"/>
-</li>
-<!-- heading -->
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<br/><br/><br/>
-<h1 style="text-align: center; color: #ddd;"> 04</h1>
-<h6 style="text-align: center; color: #333;">. PRICE LISTING .</h6>
-</li>
-<li class="triggerAnimation animated" data-animate="fadeIn">
-<img src="img/portfolio/header.jpg"/>
-<img class="border" src="img/portfolio/root-04.jpg"/>
-</li>
-</li></ul></div></div>
-
-  
-</div>
-</div>
-<!-- #footer-wrapper start -->
-<div class="footer-dark simple-style footer-box footer-custom-bkg-image footer-img-bkg-2 centered" id="footer-wrapper">
-<!-- #footer start -->
-<footer id="footer">
-<!-- .container start -->
-<div class="container">
-<!-- .row start -->
-<div class="row mb-0">
-<div class="col-md-12">
-<a class="to-top" href="#top">
-<span class="icon-container">
-<img alt="Sum logo" class="svg-theme-color" src="img/svg/to-top.svg"/>
-</span>
-</a>
-<div class="logo">
-<a href="index.html">
-<span class="icon-container">
-<img alt="Sum logo" class="svg-white" src="img/svg/logo-w.svg"/>
-</span>
-</a>
-</div><!-- .logo end -->
-</div>
-</div><!-- .row end -->
-<!-- .row start -->
-<div class="row">
-<!-- .footer-widget-container.col-md-12 start -->
-<ul class="footer-widget-container col-md-12 mb-0">
-<!-- .widget -->
-<li class="widget widget_nav_menu widget_horizontal_menu">
-<ul class="menu">
-<li class="menu-item">If you have any further questions, please don’t hesitate to <a href="mailto:sumtsang@gmail.com">Send a email</a> to me</li>
-</ul>
-</li><!-- .widget end -->
-</ul><!-- .footer-widget-container.col-md-12 end -->
-</div><!-- .row end -->
-</div><!-- .container end -->
-</footer><!-- #footer end -->
-</div><!-- #footer-wrapper end -->
-<script src="js/jquery-2.1.4.min.js"></script><!-- jQuery library -->
-<script src="bootstrap/js/bootstrap.min.js"></script><!-- .bootstrap script -->
-<script src="js/jquery.scripts.min.js"></script><!-- modernizr -->
-<!-- Sharrre post plugin -->
-<script src="js/jquery.fatNav.js" type="text/javascript"></script><!-- hamburger menu js -->
-<script src="js/jquery.magnific-popup.min.js"></script> <!-- Magnific pop up lightbox -->
-<script src="js/jquery-retina.js"></script><!-- retina -->
-<script src="js/volcanno.include.js"></script><!-- custom js functions -->
+    <script src="js/jquery-2.1.4.min.js"></script>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+    <script src="js/jquery.scripts.min.js"></script>
+    <script src="js/volcanno.include.js"></script>
 
 </body>
 </html>
