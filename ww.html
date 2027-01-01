@@ -31,7 +31,40 @@
         <!-- Main stylesheet -->
         <link rel="stylesheet" href="css/style.css"/><!-- template styles -->
         <link rel="stylesheet" href="css/responsive.css"/><!-- responsive styles -->
-    </head>
+    
+<link rel="preload" as="image" href="img/svg/logo.svg">
+<style id="site-fixes">
+/* Same side margin for header, content and footer */
+:root { --gutter: clamp(20px, 4.5vw, 80px); }
+body .page-content:not(.container-no-padding) > .container,
+body .page-content:not(.container-no-padding) > .container-fluid,
+body #footer > .container,
+body #header3 .container-fluid {
+    width: 100% !important; max-width: none !important;
+    padding-left: var(--gutter) !important; padding-right: var(--gutter) !important;
+}
+#header3 .navbar, #header3 .navbar-header, #header3 .navbar-collapse { margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
+#header3 .navbar-nav > li:last-child > a { padding-right: 0 !important; }
+
+/* Images and videos follow the new width */
+.vertical-stack-gallery img { width: 100%; height: auto; }
+.vertical-stack-gallery iframe { width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; }
+
+/* Logo is always visible */
+#header3 .logo, #header3 .logo .icon-container, #header3 .logo img { visibility: visible !important; opacity: 1 !important; }
+#header3 .logo .icon-container, #header3 .logo img { display: inline-block !important; }
+#header3 .logo img { width: auto; max-width: 160px; max-height: 40px; }
+
+/* One layer of menu text only */
+#header3 .navbar-nav > li > a::before,
+#header3 .navbar-nav > li > a::after { content: none !important; display: none !important; }
+#header3 .navbar-nav > li > a { text-shadow: none !important; transform: none !important; }
+#header3 .navbar-nav > li > a:hover { color: #2e3035 !important; }
+
+/* Show content immediately, without waiting for scripts */
+.triggerAnimation { opacity: 1 !important; visibility: visible !important; animation: none !important; }
+</style>
+</head>
 
     <body>
 
@@ -39,13 +72,6 @@
     <div class="header-wrapper header-dark-default clearfix">
 
             <!-- #header start -->
-      <header id="header">
-                <!-- .header-inner start -->
-                <div class="header-inner">
-
-                    <!-- .container-fluid start -->                    <!-- .container-fluid end -->
-                </div><!-- .header-inner end -->
-            </header>
 <header id="header3">
     <!-- .header-inner start -->
     <div class="header-inner">
@@ -60,7 +86,7 @@
                         <nav class="navbar navbar-default nav-left pi-mega">
                           <!-- .navbar-header start -->
                           <div class="navbar-header">
-                            <div class="logo"> <a href="index.html"> <span class="icon-container logo-light"> <img class="svg-white" src="img/svg/logo-w.svg" alt="Sum logo"/></span> <span class="icon-container logo-dark"> <img class="svg-black" src="img/svg/logo.svg" alt="Sum logo"/></span></a></div>
+                            <div class="logo"> <a href="index.html"><span class="icon-container"><img src="img/svg/logo.svg" alt="SumTsanG"></span></a></div>
                             <!-- .logo end -->
                             <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav" aria-expanded="false"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span></button>
                           </div>
@@ -69,8 +95,8 @@
                           <div id="main-nav" class="collapse navbar-collapse">
                             <!-- navigation links start -->
                             <ul class="nav navbar-nav">
-                              <li class="menu-item-has-children dropdown current-menu-item menu-large"> <a href="index.html" data-hover="Portfolio">Portfolio</a></li>
-                              <li><a href="contact.html" data-hover="contact">contact</a></li>
+                              <li class="menu-item-has-children dropdown current-menu-item menu-large"> <a href="index.html">Portfolio</a></li>
+                              <li><a href="contact.html">contact</a></li>
                             </ul>
                             <!-- .nav.navbar-nav end -->
                           </div>
@@ -111,8 +137,8 @@
                             </li>
                             
                             <li class="triggerAnimation animated" data-animate="fadeIn">
-                               <img src="img/portfolio/header.jpg">
-                                <img src="img/portfolio/ww-wf-home-pay.jpg" class="border">
+                               <img loading="lazy" src="img/portfolio/header.jpg">
+                                <img loading="lazy" src="img/portfolio/ww-wf-home-pay.jpg" class="border">
                             </li>
                             
                                                         
@@ -125,16 +151,16 @@
                             </li>
                             
                             <li class="triggerAnimation animated" data-animate="fadeIn">
-                               <img src="img/portfolio/header.jpg">
-                                <img src="img/portfolio/ww-ecom-01.jpg" class="">
+                               <img loading="lazy" src="img/portfolio/header.jpg">
+                                <img loading="lazy" src="img/portfolio/ww-ecom-01.jpg" class="">
 
-<img src="img/portfolio/ww-ecom-02.jpg" class="">
+<img loading="lazy" src="img/portfolio/ww-ecom-02.jpg" class="">
 
-<img src="img/portfolio/ww-ecom-03.jpg" class="">
+<img loading="lazy" src="img/portfolio/ww-ecom-03.jpg" class="">
 
-<img src="img/portfolio/ww-ecom-04.jpg" class="">
+<img loading="lazy" src="img/portfolio/ww-ecom-04.jpg" class="">
 
-<img src="img/portfolio/ww-ecom-05.jpg" class="">
+<img loading="lazy" src="img/portfolio/ww-ecom-05.jpg" class="">
 </li>
 
                                                                  
